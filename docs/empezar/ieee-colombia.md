@@ -7,7 +7,7 @@ La Sección Colombia es la representación profesional de IEEE en el país: agru
 - **Representa a IEEE en Colombia** y a los miembros colombianos ante IEEE.
 - **Reúne a las unidades del país:** Ramas Estudiantiles, Capítulos técnicos, Grupos de Afinidad y Subsecciones.
 - **Organiza actividades nacionales:** eventos, conferencias, talleres y la revista [Voltaje](https://voltaje.ieee.org.co).
-- **Apoya a las Ramas** a través del equipo SAC (Student Activities Committee): reunión nacional (RNR), premios y entrega del rebate. Ver [Rebate: cómo se calcula y cómo cobrarlo](../dinero/rebate.md) y [Premios y Reconocimientos](../premios/index.md).
+- **Apoya a las Ramas** a través del equipo SAC (Student Activities Committee): reunión nacional (RNR), premios y entrega del rebate. Ver [El SAC Colombia](../sac/index.md), [Rebate: cómo se calcula y cómo cobrarlo](../dinero/rebate.md) y [Premios y Reconocimientos](../premios/index.md).
 
 ## ¿Cómo se organiza?
 

@@ -77,6 +77,7 @@ nav:
       - empezar/index.md
       - "IEEE en Colombia": empezar/ieee-colombia.md
       - "Cómo unirse a IEEE": empezar/unirse.md
+      - "Cómo abrir una Rama": empezar/abrir-rama.md
       - "Participar como voluntario": empezar/participar.md
   - "Mi cargo":
       - mi-cargo/index.md
@@ -116,6 +117,12 @@ nav:
       - premios/index.md
       - "Premios del SAC Colombia": premios/premios-sac-colombia.md
       - "Premios regionales e internacionales": premios/premios-regionales.md
+  - "El SAC Colombia":
+      - sac/index.md
+      - "Qué es el SAC Colombia": sac/que-es-el-sac.md
+      - "Programas y eventos del SAC": sac/programas.md
+      - "Ser sede de un evento zonal": sac/evento-zonal.md
+      - "Vitalidad de tu Rama": sac/vitalidad.md
   - "Aprender más":
       - aprender/index.md
       - "Glosario": aprender/glosario.md

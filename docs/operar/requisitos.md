@@ -22,6 +22,7 @@ Los Capítulos y Grupos de Afinidad tienen sus propios requisitos: ver [Capítul
 
 Sigue la guía del SAC de la Región 9 y el proceso de *Formations & Petitions* de MGA.
 
+- [Cómo abrir una Rama](../empezar/abrir-rama.md): resumen del proceso.
 - [Requisitos para crear una Rama (R9 SAC, español)](https://r9.ieee.org/sac/wp-content/uploads/sites/105/2024/06/ES-Requirements-for-the-creation-of-a-Student-Branch.-.pdf)
 - [Crear una unidad estudiantil (R9 SAC)](https://r9.ieee.org/sac/create-a-student-organizational-unit/)
 - [Formations & Petitions (MGA)](https://mga.ieee.org/resources-operations/formations-petitions)

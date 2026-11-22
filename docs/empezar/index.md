@@ -1,6 +1,6 @@
 # Empezar en IEEE
 
-Úsala si eres nuevo en IEEE o en tu Rama. Resume qué es IEEE y te dice qué leer después: [Cómo unirse a IEEE](unirse.md) para hacerte miembro, [Participar como voluntario](participar.md) para sumarte a tu Rama y [IEEE en Colombia](ieee-colombia.md) para entender la Sección.
+Úsala si eres nuevo en IEEE o en tu Rama. Resume qué es IEEE y te dice qué leer después: [Cómo unirse a IEEE](unirse.md) para hacerte miembro, [Cómo abrir una Rama](abrir-rama.md) si tu universidad no tiene una, [Participar como voluntario](participar.md) para sumarte a tu Rama y [IEEE en Colombia](ieee-colombia.md) para entender la Sección.
 
 ## ¿Qué es IEEE?
 

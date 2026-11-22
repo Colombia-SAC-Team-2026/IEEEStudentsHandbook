@@ -22,6 +22,10 @@ Respuestas cortas a las dudas más comunes. Cada una enlaza a la página con el 
 
     Se necesitan al menos 6 miembros estudiantes de una misma Sociedad, un Consejero de Capítulo y una petición digital en [petition.ieee.org](https://petition.ieee.org/). Paso a paso en [Cómo crear un Capítulo](../capitulos/crear-capitulo.md). Para un Grupo de Afinidad, ver [Cómo crear un Grupo de Afinidad](../capitulos/crear-grupo-afinidad.md).
 
+??? question "¿Cómo abro una Rama en mi universidad?"
+
+    Se necesitan 12 estudiantes miembros de IEEE que firmen una petición en línea, con el aval del jefe de Departamento, un Consejero profesor y dos profesores miembros de IEEE. Resumen en [Cómo abrir una Rama](../empezar/abrir-rama.md).
+
 ??? question "¿Qué diferencia hay entre un Capítulo técnico y un Grupo de Afinidad?"
 
     El Capítulo se centra en una disciplina técnica de una Sociedad (por ejemplo Robótica y Automatización, RAS, o Potencia y Energía, PES). El Grupo de Afinidad (Affinity Group) agrupa intereses transversales, como WIE (Women in Engineering) o SIGHT (tecnología con impacto humanitario). Ver [Capítulos y Grupos de Afinidad](../capitulos/index.md).
