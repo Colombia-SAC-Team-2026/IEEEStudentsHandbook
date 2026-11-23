@@ -2,6 +2,8 @@
 
 Postular a premios da visibilidad a la Rama y reconoce el trabajo del equipo. Las fechas cambian cada año: revisa siempre la página oficial. Para concursos de la Región 9 y premios internacionales, mira [Premios regionales e internacionales](premios-regionales.md).
 
+![Ganadores y jurado frente a la pantalla de Premios RNR 2025](../imagenes/premios-rnr-2025.webp "Entrega de los premios del SAC Colombia en la RNR 2025, Bucaramanga"){ loading=lazy }
+
 El SAC Colombia entrega sus premios cada año en la **Reunión Nacional de Ramas Estudiantiles (RNR)**. En 2026 la convocatoria estuvo abierta del 19 de junio al 31 de julio, con postulación por formulario para cada categoría:
 
 - Rama Ejemplar del Año

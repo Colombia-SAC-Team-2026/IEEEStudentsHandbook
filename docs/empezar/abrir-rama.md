@@ -6,6 +6,8 @@ Si tu universidad no tiene Rama Estudiantil (Student Branch), puedes pedir su cr
 
     Las universidades del Caribe colombiano pertenecen a la Sección ColCaribe, no a la Sección Colombia.
 
+![Foto grupal de estudiantes con la bandera de IEEE Day en un campus](../imagenes/ieee-day-andes.webp "IEEE Day en la Universidad de los Andes, Bogotá"){ loading=lazy }
+
 ## Quién participa
 
 | Rol | Quién es | Requisitos |

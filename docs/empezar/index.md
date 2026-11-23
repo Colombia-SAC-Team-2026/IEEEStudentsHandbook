@@ -21,7 +21,7 @@ Dentro de una Rama pueden existir unidades más pequeñas con un enfoque propio:
 
 Ambos funcionan como comités de la Rama y necesitan al menos 6 miembros para crearse. Ver [Capítulos y Grupos de Afinidad](../capitulos/index.md).
 
-![Miembros de una Rama Estudiantil IEEE reunidos en su universidad](../imagenes/ICESI.webp){ loading=lazy }
+![Directivos de Ramas, Capítulos y Grupos de Afinidad reunidos en un auditorio con banderas de IEEE](../imagenes/bootcamp-2026-bogota.webp "Bootcamp de Directivos 2026, sede Bogotá, Universidad de los Andes, 9 de mayo de 2026"){ loading=lazy }
 
 ## ¿Dónde encaja la Rama dentro de IEEE?
 

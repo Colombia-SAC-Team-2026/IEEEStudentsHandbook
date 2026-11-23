@@ -2,6 +2,8 @@
 
 Los eventos zonales los organiza una Rama con el apoyo del equipo zonal del SAC. Esta página resume el flujo general.
 
+![Estudiantes de varias Ramas y Capítulos con sus banderas en un auditorio](../imagenes/zona-centro-javeriana.webp "Encuentro de la Zona Centro en la Pontificia Universidad Javeriana, Bogotá, 29 de mayo de 2026"){ loading=lazy }
+
 1. **Habla con el líder de tu zona** (ver [¿A quién preguntar?](../ayuda/contacto.md)) y presenta una propuesta con: datos de la unidad y persona de contacto, objetivos del evento, por qué ese tema y esa fecha, cronograma de planeación, agenda hora a hora con un responsable por bloque y presupuesto estimado con sus fuentes de financiación.
 2. **Selección:** si hay varias propuestas, el líder de zona elige la sede según la originalidad de la propuesta, las oportunidades de interacción para las unidades asistentes y la diversidad de postulantes. Una misma universidad no puede ser sede dos veces en el mismo año, para que los eventos zonales roten entre universidades.
 3. **Patrocinios:** cualquier solicitud de patrocinio a IEEE se pide con al menos un mes de anticipación y pasa primero por el equipo SAC para revisión.

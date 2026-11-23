@@ -16,6 +16,8 @@ Atiende a las Ramas, los Capítulos, los Grupos de Afinidad y sus miembros.
 
 ## Cómo se organiza
 
+![Integrantes del equipo SAC con la bandera del SAC Team IEEE Colombia Section](../imagenes/sac-team-2026.webp "Integrantes del equipo SAC Colombia 2026"){ loading=lazy }
+
 - **Presidente de Actividades Estudiantiles de la Sección (SSAC):** preside el SAC, es parte del comité ejecutivo (ExCom) de la Sección y responde ante el presidente de la Sección.
 - **Representante Estudiantil de la Sección (SSR):** según el CLE, trabaja con todas las organizaciones estudiantiles de la Sección.
 - **Zonal:** líderes de zona (Centro, Suroccidente, Eje Cafetero, Antioquia y Santanderes; los departamentos de cada una están en [IEEE en Colombia](../empezar/ieee-colombia.md#zonas)). Dan apoyo continuo a las unidades, organizan eventos zonales, hacen seguimiento de vTools y membresía, apoyan la apertura y reactivación de Ramas y entregan el New Officer Handbook.

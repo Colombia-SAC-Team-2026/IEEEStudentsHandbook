@@ -9,6 +9,8 @@ Los mínimos están en [Requisitos de una Rama](../operar/requisitos.md) y la re
 
 ## Tablero público
 
+![Captura del tablero de vitalidad con el resumen de unidades y la tabla de Ramas](../imagenes/dashboard-vitalidad.webp "Tablero público de vitalidad de las unidades estudiantiles de la Sección Colombia (captura de 2026)"){ loading=lazy }
+
 El Comité construyó un [tablero de vitalidad](https://crola1702.github.io/st_ou_vitality) que reúne los reportes de actividad en vTools, el estado de membresía y las juntas directivas. Los líderes de zona lo usan para explicar la situación de una unidad y su elegibilidad para el rebate. También incluye un reporte por Sociedad.
 
 ## Cómo mejorar tu estado
