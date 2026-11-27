@@ -26,7 +26,7 @@ Sigue [Tu primer mes como directivo](primer-mes.md): este cargo no agrega pasos 
 
 - [ ] Mantener el registro de voluntarios, las actas y los documentos no financieros.
 - [ ] Enviar las convocatorias a las reuniones de la junta directiva.
-- [ ] Preparar la agenda de cada reunión y convertirla en acta.
+- [ ] Preparar la agenda de cada reunión y convertirla en acta ([cómo conducir una reunión](../operar/junta-directiva.md#como-conducir-una-reunion)).
 - [ ] Mantener el calendario (hay un [calendario de ejemplo](https://students.ieee.org/student-branch-calendar/) de IEEE Students).
 - [ ] Reportar cada evento en [vTools Events](https://events.vtools.ieee.org/) (ver [Reportes y fechas límite](../operar/reportes.md)).
 

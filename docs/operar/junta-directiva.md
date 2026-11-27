@@ -18,5 +18,18 @@ Repartir bien las tareas evita duplicar trabajo y asegura que la Rama siga funci
 
     **Equipos pequeños:** el Secretario puede llevar los canales digitales, el Vicepresidente los eventos, el Tesorero la logística y los patrocinios, y el Presidente la membresía y el contacto institucional.
 
-Plan de acción y cursos de cada cargo: [tabla de cargos en el CLE](../aprender/formacion-por-cargo.md) · [CLE · Volunteers](https://ieee-elearning.org/totara/dashboard/index.php?id=2) · Requisitos de cada cargo: [Officer qualifications (MGA)](https://mga.ieee.org/resources-operations/geographic-unit/reporting-rebates/officer-forms/officers) · Formación del tesorero: [MGA Unit Financial Reporting & Treasurer Training](https://ieee-elearning.org/course/view.php?id=459)
+## Cómo conducir una reunión
+
+El plan de acción del CLE para el Presidente y el Secretario recomienda conducir las reuniones de la junta con las reglas de Robert (Robert's Rules of Order). Lo práctico:
+
+- [ ] Fijar un horario regular de reunión y no moverlo por uno o dos miembros.
+- [ ] Enviar la agenda con anticipación, con un recordatorio. Si una propuesta trae muchos datos, enviarlos antes para que todos los lean.
+- [ ] Ubicar la decisión más difícil en la mitad de la agenda, no al inicio ni al final.
+- [ ] Decidir con una moción: un miembro propone ("propongo que..."), otro la secunda, quien preside la repite, se discute, se vota y se anuncia el resultado.
+- [ ] No volver a discutir una moción que ya se votó.
+- [ ] Si algo se acordó por fuera de la reunión, llevarlo a la junta completa para discutirlo y votarlo.
+- [ ] Asignar cada tarea a una persona con nombre y una fecha, y revisar el avance en la siguiente reunión.
+- [ ] Convertir la agenda en acta al terminar (lo hace el [Secretario](../mi-cargo/secretario.md)).
+
+Plan de acción y cursos de cada cargo: [tabla de cargos en el CLE](../aprender/formacion-por-cargo.md) · [CLE · Volunteers](https://ieee-elearning.org/totara/dashboard/index.php?id=2) · Requisitos de cada cargo: [Officer qualifications (MGA)](https://mga.ieee.org/resources-operations/geographic-unit/reporting-rebates/officer-forms/officers) · Formación del tesorero: [MGA Unit Financial Reporting & Treasurer Training](https://ieee-elearning.org/course/view.php?id=459) · Reuniones: [Roberts Rules (CLE)](https://ieee-elearning.org/mod/resource/view.php?id=1360), [agenda a acta (CLE)](https://ieee-elearning.org/mod/resource/view.php?id=1394)
 { .sources }

@@ -33,7 +33,7 @@ Empieza por [Tu primer mes como directivo](primer-mes.md). Además, como Preside
 - [ ] Decidir qué comités necesita la Rama y nombrar a sus coordinadores.
 - [ ] Hacer el presupuesto de la Rama con el Tesorero.
 - [ ] Coordinar con el Consejero.
-- [ ] Organizar reuniones con agenda y acta (reglas de Robert, un procedimiento estándar para conducir reuniones).
+- [ ] Organizar reuniones con agenda y acta ([cómo conducir una reunión](../operar/junta-directiva.md#como-conducir-una-reunion)).
 - [ ] Planear y registrar el primer evento en [vTools Events](https://events.vtools.ieee.org/).
 - [ ] Organizar premios, eventos y actividades como IEEEXtreme.
 - [ ] Coordinar actividades con la Sección y la Región.

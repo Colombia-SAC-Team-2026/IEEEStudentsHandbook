@@ -21,7 +21,7 @@ Sigue [Tu primer mes como directivo](primer-mes.md): este cargo no agrega pasos 
 ## Tareas administrativas clave
 
 - [ ] Apoyar al presidente en la definición de metas, las reuniones de la junta directiva y el presupuesto.
-- [ ] Apoyar la organización de reuniones: agenda, actas y reglas de Robert (un procedimiento estándar para conducir reuniones).
+- [ ] Apoyar la organización de reuniones: agenda, actas y [reglas de Robert](../operar/junta-directiva.md#como-conducir-una-reunion).
 - [ ] Impulsar actividades: [premios](../premios/index.md), IEEEXtreme, concursos de artículos y eventos sociales.
 - [ ] Reclutar voluntarios.
 
