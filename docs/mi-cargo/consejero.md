@@ -23,6 +23,34 @@ Estos son los puntos donde tu acompañamiento más ayuda a que la Rama siga acti
 - **Membresía:** si la junta está reportada en vTools, el Presidente y tú tienen acceso automático a la lista de miembros en OU Analytics. Ver [Plan de captación y renovación](../membresia/plan-de-captacion.md).
 - **Estar al día en vTools:** el Presidente y el Consejero deben tener la membresía vigente. Hay un [tutorial para verificarlo (R9 SAC)](https://www.youtube.com/watch?v=5bataukh1wk).
 
+## Articular la Rama con la universidad
+
+El Consejero es el puente entre la Rama y la universidad: decanos, directores de programa, profesores y semilleros. No es un rol pasivo. Desde su disciplina, ayuda a la Rama con permisos, espacios, proyectos y visibilidad ante la institución.
+
+### Cómo aporta la Rama a la calidad del programa
+
+Las actividades de la Rama sirven de evidencia en el registro calificado y en la acreditación de alta calidad de los programas. Encajan sobre todo en:
+
+- Relación con el sector externo e interacción con el entorno nacional e internacional (charlas, visitas, congresos, RNR y eventos zonales).
+- Investigación e innovación (proyectos, prototipos y trabajo con los semilleros de la facultad).
+- Bienestar de la comunidad académica, permanencia de los estudiantes y seguimiento de egresados.
+
+Para aprovecharlo, la Rama puede entregar al programa un **informe de gestión semestral** que separe las actividades de la Rama y las de cada Capítulo, con indicadores y un resumen financiero. Ese informe alimenta el documento maestro del programa y la autoevaluación de la universidad.
+
+### Planeación anual de la Rama
+
+1. **Orientación estratégica:** a partir de la identidad de la universidad, el Consejero ayuda a la junta a definir hacia dónde va la Rama ese año.
+2. **Planeación de actividades:** la junta define actividades sociales, técnicas, académicas, de recaudo de fondos y de integración. El Consejero ayuda a ajustarlas a la capacidad real de la Rama (miembros activos y Capítulos).
+3. **Documentación:** el plan queda en el Plan Anual, que firma el Consejero (fechas en [Reportes y fechas límite](../operar/reportes.md)).
+4. **Seguimiento:** el avance se revisa con los eventos reportados en vTools y con indicadores propios. Lo aprendido orienta el plan del año siguiente.
+
+### Beneficios para cada parte
+
+- **Para la universidad:** reputación, estudiantes mejor formados, vínculo con la industria y apoyo a la acreditación.
+- **Para la Rama:** más miembros, habilidades técnicas, contactos internacionales y liderazgo.
+
+Para mostrar ese beneficio a mediano plazo, mide con indicadores (miembros, actividades, asistentes), encuestas de impacto, seguimiento de egresados e impacto en la comunidad.
+
 ## Reconocimiento
 
 El SAC Colombia entrega el premio **Consejero Legendario** en la RNR, y el programa de premios SAC de MGA incluye el Outstanding Branch Counselor. Ver [Premios y Reconocimientos](../premios/index.md).
@@ -57,5 +85,5 @@ Basado en el plan de acción del CLE para este cargo. Marca lo que completes; el
 
 [Plan de acción](https://ieee-elearning.org/course/view.php?id=267&section=18) ([First 30 Days](https://ieee-elearning.org/mod/checklist/view.php?id=1378) · [Key Administrative Items](https://ieee-elearning.org/mod/checklist/view.php?id=1344)) · [cursos recomendados](https://ieee-elearning.org/totara/program/required.php?id=43) · [descripción del cargo](https://ieee-elearning.org/mod/page/view.php?id=1998). Requiere cuenta IEEE.
 
-Fuente: planes de acción y descripciones de cargo del Center for Leadership Excellence (CLE), consultados en noviembre de 2026.
+Fuentes: planes de acción y descripciones de cargo del Center for Leadership Excellence (CLE), consultados en noviembre de 2026 · Presentaciones a Consejeros y directivos de Rama, IEEE Colombia (septiembre de 2025 y octubre de 2026).
 { .sources }
